@@ -1,0 +1,9 @@
+{
+  "className": "LinearVelocity",
+  "properties": {
+    "Enabled": false,
+    "ForceLimitsEnabled": false,
+    "MaxForce": 1000000000,
+    "RelativeTo": "Attachment0"
+  }
+}

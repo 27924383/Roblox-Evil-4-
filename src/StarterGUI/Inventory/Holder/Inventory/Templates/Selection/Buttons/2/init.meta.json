@@ -1,0 +1,28 @@
+{
+  "className": "TextButton",
+  "properties": {
+    "Attributes": {
+      "PositionInList": 2
+    },
+    "AutoButtonColor": false,
+    "BackgroundColor3": [1, 1, 1],
+    "BackgroundTransparency": 1,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/SourceSansPro.json",
+      "style": "Normal",
+      "weight": "Regular"
+    },
+    "Position": [[0.0, 0.0], [0.3461, 0.0]],
+    "Size": [[1.0, 0.0], [0.333, 0.0]],
+    "Text": "Examine",
+    "TextColor3": [0.9804, 0.9804, 0.9804],
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextWrapped": true,
+    "TextXAlignment": "Left",
+    "ZIndex": 14
+  }
+}

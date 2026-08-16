@@ -1,0 +1,13 @@
+{
+  "className": "Part",
+  "properties": {
+    "BottomSurface": "Smooth",
+    "CanCollide": false,
+    "CFrame": [2.8953, 6.388, -108.9423, 1.0, 0, -0.0078, 0.0078, -0.0215, 0.9997, -0.0002, -0.9998, -0.0215],
+    "CollisionGroup": "GanadoWeapon",
+    "CollisionGroupId": 4,
+    "Size": [0.4466, 0.0805, 1.1061],
+    "TopSurface": "Smooth",
+    "Transparency": 1
+  }
+}

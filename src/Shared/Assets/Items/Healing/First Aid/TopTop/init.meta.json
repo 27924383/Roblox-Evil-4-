@@ -1,0 +1,15 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "Anchored": true,
+    "CFrame": [-45.3742, 9.3968, -176.9059, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "Color": [248, 248, 248],
+    "InitialSize": [3.6374, 0.8621, 3.6374],
+    "Material": "Metal",
+    "MaterialVariant": "Metal",
+    "MeshContent": "rbxassetid://18320371410",
+    "PivotOffset": [0, -0.8167, 0, 1.0, 0, 0, 0, 0, -1, 0, 1.0, 0],
+    "RenderFidelity": "Precise",
+    "Size": [0.6008, 0.1424, 0.6008]
+  }
+}

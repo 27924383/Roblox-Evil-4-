@@ -1,0 +1,17 @@
+{
+  "className": "Part",
+  "properties": {
+    "Anchored": true,
+    "BottomSurface": "Smooth",
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CastShadow": false,
+    "CFrame": [-5.6, 4.4, -80.2, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "Color": [255, 0, 0],
+    "Material": "Neon",
+    "Shape": "Ball",
+    "Size": [0.5, 0.5, 0.5],
+    "TopSurface": "Smooth"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [257.36, 0.3324, -241.3099, -0.9998, -0.0176, 0.0003, -0.0176, 0.9998, -0.0029, -0.0003, -0.0029, -1.0],
+    "Color": [184, 184, 184],
+    "InitialSize": [231.9032, 23.4606, 23.4781],
+    "Material": "Wood",
+    "MaterialVariant": "ProcessedWood",
+    "MeshContent": "rbxassetid://18936657231",
+    "PivotOffset": [1.4407, 0.0001, 0, 0, 0, -1, -1, 0, 0, 0, 1, 0],
+    "Size": [3.3628, 0.1884, 0.1886]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [11.8922, 10.0179, -121.573, -0.0003, -0.0195, -0.9998, 0.0166, 0.9997, -0.0195, 0.9999, -0.0166, 0],
+    "Color": [17, 17, 17],
+    "InitialSize": [1.401, 2.8587, 1.321],
+    "Material": "LeafyGrass",
+    "MeshContent": "rbxassetid://17053902660",
+    "Size": [1.3574, 2.8089, 1.2799],
+    "TextureContent": "http://www.roblox.com/asset/?id=17053912000"
+  }
+}

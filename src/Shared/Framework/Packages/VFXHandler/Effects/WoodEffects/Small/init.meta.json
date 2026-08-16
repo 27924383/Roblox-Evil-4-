@@ -1,0 +1,30 @@
+{
+  "className": "ParticleEmitter",
+  "properties": {
+    "Acceleration": [0, -6, 0],
+    "Color": [{
+        "color": [0.7725, 0.4275, 0.0314],
+        "time": 0.0
+      }, {
+        "color": [1.0, 0.502, 0.0],
+        "time": 1.0
+      }],
+    "Lifetime": [3, 3],
+    "Orientation": "VelocityPerpendicular",
+    "Rate": 0,
+    "Rotation": [70, 70],
+    "RotSpeed": [30, 30],
+    "Shape": "Sphere",
+    "Size": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 0.5
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 0.0
+      }],
+    "Speed": [6, 6],
+    "Texture": "rbxassetid://17516393189"
+  }
+}

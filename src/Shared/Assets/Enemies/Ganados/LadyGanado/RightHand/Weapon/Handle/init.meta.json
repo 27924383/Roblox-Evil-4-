@@ -1,0 +1,15 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [11.8801, 7.8281, -123.01, 0.0193, -0.9998, -0.0031, -0.9874, -0.0195, 0.1573, -0.1573, 0, -0.9876],
+    "Color": [45, 70, 88],
+    "DoubleSided": true,
+    "EnableFluidForces": false,
+    "InitialSize": [24.9016, 50, 14.9921],
+    "Material": "Mud",
+    "MeshContent": "rbxassetid://13712331086",
+    "RenderFidelity": "Precise",
+    "Size": [0.6491, 1.3033, 0.2408]
+  }
+}

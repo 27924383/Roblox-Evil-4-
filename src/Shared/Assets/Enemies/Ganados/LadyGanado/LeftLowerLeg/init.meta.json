@@ -1,0 +1,12 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [11.905, 6.551, -121.0164, 0.0003, -0.0195, 0.9998, -0.0166, 0.9997, 0.0195, -0.9999, -0.0166, 0],
+    "Color": [204, 142, 105],
+    "InitialSize": [1, 1.1931, 1],
+    "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071049",
+    "RenderFidelity": "Precise",
+    "Size": [0.9928, 1.3007, 0.9728]
+  }
+}

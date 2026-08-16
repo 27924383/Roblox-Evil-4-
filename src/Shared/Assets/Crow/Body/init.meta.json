@@ -1,0 +1,15 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [-11.618, 6.1144, -76.2296, 0.999, 0.0247, 0.0361, -0.0225, 0.9978, -0.0618, -0.0375, 0.0609, 0.9974],
+    "InitialSize": [83.35, 94.02, 138.4899],
+    "Massless": true,
+    "MeshContent": "rbxassetid://131858829286092",
+    "PivotOffset": [0, 0, -0.0, 0.866, 0.0, 0.5, -0.0, 1, 0, -0.5, -0.0, 0.866],
+    "Size": [1.4202, 1.602, 2.3597],
+    "TextureContent": "rbxassetid://121954858387961"
+  }
+}

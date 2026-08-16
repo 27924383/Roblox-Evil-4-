@@ -1,0 +1,13 @@
+{
+  "className": "Part",
+  "properties": {
+    "BottomSurface": "Smooth",
+    "CanCollide": false,
+    "CanTouch": false,
+    "CFrame": [-67.8325, 19.7472, -137.1189, 1, 0, 0, 0, 1, 0, 0, 0, 1.0],
+    "EnableFluidForces": false,
+    "PivotOffset": [0, 0, -0.0, -0.9998, 0, 0.0175, 0, 1, 0, -0.0175, 0, -0.9998],
+    "Size": [2, 1.6, 2],
+    "TopSurface": "Smooth"
+  }
+}

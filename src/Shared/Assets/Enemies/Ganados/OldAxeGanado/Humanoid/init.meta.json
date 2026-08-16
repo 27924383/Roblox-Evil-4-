@@ -1,0 +1,10 @@
+{
+  "className": "Humanoid",
+  "properties": {
+    "BreakJointsOnDeath": false,
+    "DisplayDistanceType": "None",
+    "HipHeight": 2.1924,
+    "RigType": "R15",
+    "WalkSpeed": 5
+  }
+}

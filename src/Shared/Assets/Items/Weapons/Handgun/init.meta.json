@@ -1,0 +1,8 @@
+{
+  "className": "Tool",
+  "properties": {
+    "CanBeDropped": false,
+    "Grip": [0.1544, -0.1541, 0.0168, 0, 0, -1, 0, 1, 0, 1, 0, 0],
+    "RequiresHandle": false
+  }
+}

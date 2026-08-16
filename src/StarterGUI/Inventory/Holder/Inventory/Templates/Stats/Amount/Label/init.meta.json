@@ -1,0 +1,23 @@
+{
+  "className": "TextLabel",
+  "properties": {
+    "BackgroundColor3": [0, 0, 0],
+    "BackgroundTransparency": 0.3,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/TitilliumWeb.json",
+      "style": "Italic",
+      "weight": "Regular"
+    },
+    "Size": [[1.0, 0.0], [1.0, 0.0]],
+    "Text": "12",
+    "TextColor3": [0.8706, 0.8706, 0.8706],
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextTransparency": 0.08,
+    "TextWrapped": true,
+    "ZIndex": 6
+  }
+}

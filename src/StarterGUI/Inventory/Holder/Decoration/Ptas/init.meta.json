@@ -1,0 +1,26 @@
+{
+  "className": "TextLabel",
+  "properties": {
+    "BackgroundColor3": [1, 1, 1],
+    "BackgroundTransparency": 1,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/SourceSansPro.json",
+      "style": "Normal",
+      "weight": "Regular"
+    },
+    "Position": [[0.7791, 0.0], [0.1207, 0.0]],
+    "RichText": true,
+    "Size": [[0.2103, 0.0], [0.0674, 0.0]],
+    "Text": "<font color =\"#d0d0d0\">500</font> <font size =\"11\">ptas</font>",
+    "TextColor3": [0.702, 0.6627, 0.6314],
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextStrokeTransparency": 0,
+    "TextTransparency": 0.08,
+    "TextWrapped": true,
+    "TextYAlignment": "Top"
+  }
+}

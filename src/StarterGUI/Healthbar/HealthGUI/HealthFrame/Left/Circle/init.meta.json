@@ -1,0 +1,10 @@
+{
+  "className": "Frame",
+  "properties": {
+    "BackgroundColor3": [0.1529, 0.5137, 0.1333],
+    "BackgroundTransparency": 0.1,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "Size": [[1.0, 0.0], [0.99, 0.0]]
+  }
+}

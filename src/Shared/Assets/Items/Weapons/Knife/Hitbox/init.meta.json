@@ -1,0 +1,13 @@
+{
+  "className": "Part",
+  "properties": {
+    "BottomSurface": "Smooth",
+    "CanCollide": false,
+    "CastShadow": false,
+    "CFrame": [22.8299, 11.3547, -139.8577, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "EnableFluidForces": false,
+    "Size": [0.4241, 3.4368, 0.0888],
+    "TopSurface": "Smooth",
+    "Transparency": 1
+  }
+}

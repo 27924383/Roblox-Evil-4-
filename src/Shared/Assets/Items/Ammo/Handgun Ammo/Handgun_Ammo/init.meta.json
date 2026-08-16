@@ -1,0 +1,14 @@
+{
+  "className": "Part",
+  "properties": {
+    "Anchored": true,
+    "BottomSurface": "Smooth",
+    "CFrame": [-30, 7.0762, -10, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "Color": [117, 0, 0],
+    "EnableFluidForces": false,
+    "Material": "Cobblestone",
+    "PivotOffset": [0, 0, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0],
+    "Size": [1, 0.25, 0.5],
+    "TopSurface": "Smooth"
+  }
+}

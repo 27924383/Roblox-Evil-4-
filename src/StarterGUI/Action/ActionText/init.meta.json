@@ -1,0 +1,26 @@
+{
+  "className": "TextLabel",
+  "properties": {
+    "AnchorPoint": [0.5, 0.5],
+    "BackgroundColor3": [0, 0, 0],
+    "BackgroundTransparency": 1,
+    "ClipsDescendants": true,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/Guru.json",
+      "style": "Normal",
+      "weight": "Regular"
+    },
+    "Position": [[0.5, 0.0], [0.8552, 0.0]],
+    "RichText": true,
+    "Size": [[0.4529, 0.0], [0.186, 0.0]],
+    "Text": "",
+    "TextColor3": [1, 0.9412, 0.898],
+    "TextScaled": true,
+    "TextSize": 37,
+    "TextStrokeTransparency": 0,
+    "TextWrapped": true,
+    "TextYAlignment": "Top",
+    "ZIndex": 0
+  }
+}

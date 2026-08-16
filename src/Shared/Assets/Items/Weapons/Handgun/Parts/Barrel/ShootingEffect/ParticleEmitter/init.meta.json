@@ -1,0 +1,48 @@
+{
+  "className": "ParticleEmitter",
+  "properties": {
+    "Brightness": 1.095,
+    "Color": [{
+        "color": [0.5804, 0.5804, 0.5804],
+        "time": 0.0
+      }, {
+        "color": [0.6588, 0.6588, 0.6588],
+        "time": 1.0
+      }],
+    "Lifetime": [0.1, 0.1],
+    "LightEmission": 1,
+    "LightInfluence": 0.6,
+    "LockedToPart": true,
+    "Rate": 0,
+    "RotSpeed": [90, 90],
+    "ShapeStyle": "Surface",
+    "Size": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 0.0
+      }, {
+        "envelope": 0.0,
+        "time": 0.6074,
+        "value": 2.0625
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 1.0625
+      }],
+    "Speed": [0, 0],
+    "Squash": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 0.0
+      }, {
+        "envelope": 0.0,
+        "time": 0.4175,
+        "value": -0.1875
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 0.0
+      }],
+    "Texture": "rbxassetid://17003051169"
+  }
+}

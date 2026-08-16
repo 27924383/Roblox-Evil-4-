@@ -1,0 +1,8 @@
+{
+  "className": "ScreenGui",
+  "properties": {
+    "ClipToDeviceSafeArea": false,
+    "DisplayOrder": 3,
+    "ScreenInsets": "DeviceSafeInsets"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "className": "SpecialMesh",
+  "properties": {
+    "MeshId": "http://www.roblox.com/asset/?id=4770583",
+    "MeshType": "FileMesh",
+    "Scale": [3.2, 3.2, 3.2],
+    "TextureId": "http://www.roblox.com/asset/?id=4770560"
+  }
+}

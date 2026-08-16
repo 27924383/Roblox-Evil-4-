@@ -1,0 +1,11 @@
+{
+  "className": "Part",
+  "properties": {
+    "BottomSurface": "Smooth",
+    "CFrame": [-31.1829, 9.3684, -138.729, 1, 0, 0, 0, 0.9962, -0.0872, 0, 0.0872, 0.9962],
+    "Color": [248, 248, 248],
+    "Material": "Sand",
+    "Size": [0.9445, 1.1, 0.0137],
+    "TopSurface": "Smooth"
+  }
+}

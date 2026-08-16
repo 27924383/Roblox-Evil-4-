@@ -1,0 +1,9 @@
+{
+  "className": "SpecialMesh",
+  "properties": {
+    "MeshId": "rbxassetid://13570969930",
+    "MeshType": "FileMesh",
+    "Scale": [0.9387, 0.9975, 0.9723],
+    "VertexColor": [0, 0, 0]
+  }
+}

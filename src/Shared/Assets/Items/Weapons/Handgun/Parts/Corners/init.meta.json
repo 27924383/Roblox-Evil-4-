@@ -1,0 +1,25 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [0.0364, 2.985, -0.2367, 0, 0, -1, -0.9997, -0.0262, 0, -0.0262, 0.9997, 0],
+    "Color": [160, 95, 53],
+    "CustomPhysicalProperties": {
+      "acousticAbsorption": 1.0,
+      "density": 0.0001,
+      "elasticity": 0.0,
+      "elasticityWeight": 0.0,
+      "friction": 0.0,
+      "frictionWeight": 0.0
+    },
+    "DoubleSided": true,
+    "InitialSize": [105.7455, 150.9612, 77.5287],
+    "Massless": true,
+    "MaterialVariant": "Leather",
+    "MeshContent": "rbxassetid://14250967775",
+    "Reflectance": 1,
+    "Size": [0.3373, 0.4816, 0.2473]
+  }
+}

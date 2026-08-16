@@ -1,0 +1,15 @@
+{
+  "className": "Part",
+  "properties": {
+    "BottomSurface": "Smooth",
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [4.6044, 9.2645, -97.2926, 0, 0, 1, -0.041, 0.9992, 0, -0.9992, -0.041, 0],
+    "CollisionGroup": "Ganado",
+    "CollisionGroupId": 5,
+    "EnableFluidForces": false,
+    "Size": [1.2245, 1.0847, 1.0466],
+    "TopSurface": "Smooth"
+  }
+}

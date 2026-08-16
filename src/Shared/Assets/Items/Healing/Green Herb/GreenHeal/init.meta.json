@@ -1,0 +1,15 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "Anchored": true,
+    "CFrame": [-1088.1011, 7.6763, 231.2992, -0.342, 0, -0.9397, 0, 1, 0, 0.9397, 0, -0.342],
+    "Color": [105, 64, 40],
+    "DoubleSided": true,
+    "EnableFluidForces": false,
+    "InitialSize": [415.7999, 474.5273, 241.2725],
+    "Material": "Metal",
+    "MeshContent": "rbxassetid://13856009360",
+    "Size": [1.1579, 1.3214, 0.6719],
+    "TextureContent": "rbxassetid://13856030038"
+  }
+}

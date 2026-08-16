@@ -1,0 +1,14 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [3.7771, 6.6893, -98.6512, -1, -0.0, 0, 0, -0.041, -0.9992, 0.0, -0.9992, 0.041],
+    "Color": [108, 88, 75],
+    "EnableFluidForces": false,
+    "InitialSize": [848.9568, 16.5915, 80.4305],
+    "Material": "Wood",
+    "MeshContent": "rbxassetid://581134350",
+    "RenderFidelity": "Precise",
+    "Size": [2.832, 0.0718, 0.2683]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [0.0366, 2.1675, 0.0748, 0, 0, -1, -0.9997, -0.0262, 0, -0.0262, 0.9997, 0],
+    "Color": [248, 248, 248],
+    "CustomPhysicalProperties": {
+      "acousticAbsorption": 1.0,
+      "density": 0.0001,
+      "elasticity": 0.0,
+      "elasticityWeight": 0.0,
+      "friction": 0.0,
+      "frictionWeight": 0.0
+    },
+    "DoubleSided": true,
+    "InitialSize": [39.4757, 30.8035, 78.4715],
+    "Massless": true,
+    "Material": "Metal",
+    "MeshContent": "rbxassetid://14251030484",
+    "Reflectance": 1,
+    "Size": [0.1259, 0.0983, 0.2503]
+  }
+}

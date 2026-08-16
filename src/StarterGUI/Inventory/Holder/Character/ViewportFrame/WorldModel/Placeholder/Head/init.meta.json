@@ -1,0 +1,10 @@
+{
+  "className": "Part",
+  "properties": {
+    "CFrame": [0, 2.5, -7, -0.866, 0, 0.5, 0, 1, 0, -0.5, 0, -0.866],
+    "Color": [127, 127, 127],
+    "FormFactor": "Symmetric",
+    "Size": [2, 1, 1],
+    "TopSurface": "Smooth"
+  }
+}

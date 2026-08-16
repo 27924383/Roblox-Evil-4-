@@ -1,0 +1,13 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "Anchored": true,
+    "CFrame": [-1088.3403, 7.7576, 231.3425, 0.342, 0, 0.9397, 0, 1, 0, -0.9397, 0, 0.342],
+    "Color": [67, 51, 42],
+    "EnableFluidForces": false,
+    "InitialSize": [20, 30.7839, 25.5021],
+    "Material": "Wood",
+    "MeshContent": "rbxassetid://13704308938",
+    "Size": [0.9641, 1.4839, 1.2293]
+  }
+}

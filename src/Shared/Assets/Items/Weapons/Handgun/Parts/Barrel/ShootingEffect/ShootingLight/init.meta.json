@@ -1,0 +1,12 @@
+{
+  "className": "SpotLight",
+  "properties": {
+    "Angle": 81,
+    "Brightness": 2.2,
+    "Color": [1, 0.8353, 0],
+    "Enabled": false,
+    "Face": "Right",
+    "Range": 42,
+    "Shadows": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "className": "UIGradient",
+  "properties": {
+    "Color": [{
+        "color": [0.4588, 0.6471, 1.0],
+        "time": 0.0
+      }, {
+        "color": [0.4941, 0.9922, 1.0],
+        "time": 1.0
+      }]
+  }
+}

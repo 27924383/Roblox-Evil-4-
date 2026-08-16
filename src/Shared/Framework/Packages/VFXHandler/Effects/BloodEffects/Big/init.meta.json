@@ -1,0 +1,33 @@
+{
+  "className": "ParticleEmitter",
+  "properties": {
+    "Acceleration": [0, -6, 0],
+    "FlipbookFramerate": [30, 30],
+    "Lifetime": [3, 3],
+    "Orientation": "VelocityPerpendicular",
+    "Rate": 0,
+    "Rotation": [70, 70],
+    "RotSpeed": [30, 30],
+    "Shape": "Sphere",
+    "ShapePartial": 0.45,
+    "Size": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 1.1494
+      }, {
+        "envelope": 0.0,
+        "time": 0.244,
+        "value": 0.0038
+      }, {
+        "envelope": 0.0,
+        "time": 0.246,
+        "value": 0.0
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 0.0
+      }],
+    "Speed": [2, 2],
+    "Texture": "rbxassetid://85442912422025"
+  }
+}

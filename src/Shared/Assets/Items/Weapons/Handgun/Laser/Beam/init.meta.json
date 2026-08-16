@@ -1,0 +1,34 @@
+{
+  "className": "Beam",
+  "properties": {
+    "Color": [{
+        "color": [1.0, 0.0, 0.0],
+        "time": 0.0
+      }, {
+        "color": [1.0, 0.0, 0.0],
+        "time": 1.0
+      }],
+    "Enabled": false,
+    "FaceCamera": true,
+    "LightEmission": 1,
+    "LightInfluence": 1,
+    "Segments": 1,
+    "TextureLength": 0.1,
+    "TextureSpeed": -1,
+    "Transparency": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 0.5
+      }, {
+        "envelope": 0.0,
+        "time": 0.5,
+        "value": 0.7
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 0.5
+      }],
+    "Width0": 0.05,
+    "Width1": 0.05
+  }
+}

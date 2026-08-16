@@ -1,0 +1,14 @@
+{
+  "className": "Part",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [4.469, 7.5119, -97.2207, 0, 0, 1, -0.041, 0.9992, 0, -0.9992, -0.041, 0],
+    "CollisionGroup": "Ganado",
+    "CollisionGroupId": 5,
+    "PivotOffset": [0, -3.1924, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "Size": [2, 2, 1],
+    "Transparency": 1
+  }
+}

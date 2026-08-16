@@ -1,0 +1,14 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [1.8637, 6.2691, -104.8293, -0.9998, -0.0176, 0.0003, -0.0176, 0.9998, -0.0029, -0.0003, -0.0029, -1.0],
+    "Color": [160, 95, 53],
+    "InitialSize": [34.32, 33.729, 34.1568],
+    "Material": "Wood",
+    "MaterialVariant": "BarkWood",
+    "MeshContent": "rbxassetid://18936657238",
+    "PivotOffset": [1.8672, 0.0001, 0, 0, 0, -1, -1, 0, 0, 0, 1, 0],
+    "Size": [0.2757, 0.2709, 0.2744]
+  }
+}

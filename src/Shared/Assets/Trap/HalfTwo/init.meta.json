@@ -1,0 +1,12 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CFrame": [228.9311, -6.214, -231.7802, 0.0169, 0, -0.9999, 0, 1.0, 0, 0.9999, 0, 0.0169],
+    "Color": [75, 75, 76],
+    "DoubleSided": true,
+    "InitialSize": [2.4873, 0.3589, 1.2437],
+    "Material": "Metal",
+    "MeshContent": "rbxassetid://15009149052",
+    "Size": [2.4873, 0.3589, 1.2437]
+  }
+}

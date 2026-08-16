@@ -1,0 +1,11 @@
+{
+  "className": "AlignOrientation",
+  "properties": {
+    "CFrame": [0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+    "MaxTorque": 9223372036854775807,
+    "Mode": "OneAttachment",
+    "ReactionTorqueEnabled": true,
+    "Responsiveness": 200,
+    "Visible": true
+  }
+}

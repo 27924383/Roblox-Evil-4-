@@ -1,0 +1,14 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [-11.4656, 6.1619, -76.2126, 0.999, 0.0248, 0.0361, -0.0225, 0.9978, -0.0618, -0.0375, 0.0609, 0.9974],
+    "InitialSize": [47.83, 38.5099, 108.3401],
+    "Massless": true,
+    "MeshContent": "rbxassetid://120615113903002",
+    "Size": [0.815, 0.6562, 1.846],
+    "TextureContent": "rbxassetid://121954858387961"
+  }
+}

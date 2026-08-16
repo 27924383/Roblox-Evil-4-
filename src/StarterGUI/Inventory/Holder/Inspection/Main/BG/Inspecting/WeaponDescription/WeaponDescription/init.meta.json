@@ -1,0 +1,26 @@
+{
+  "className": "TextLabel",
+  "properties": {
+    "BackgroundColor3": [1, 1, 1],
+    "BackgroundTransparency": 1,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/TitilliumWeb.json",
+      "style": "Normal",
+      "weight": "Regular"
+    },
+    "Position": [[0.0151, 0.0], [0.2324, 0.0]],
+    "Size": [[0.9625, 0.0], [0.6333, 0.0]],
+    "Text": "This powerful gun was made to hipty hopty all of skibidi toilet kids' liv",
+    "TextColor3": [0.7961, 0.7961, 0.7961],
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextTransparency": 0.08,
+    "TextWrapped": true,
+    "TextXAlignment": "Left",
+    "TextYAlignment": "Top",
+    "ZIndex": 108
+  }
+}

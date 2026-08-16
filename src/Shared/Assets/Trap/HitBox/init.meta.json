@@ -1,0 +1,15 @@
+{
+  "className": "Part",
+  "properties": {
+    "Anchored": true,
+    "BottomSurface": "Smooth",
+    "CanCollide": false,
+    "CastShadow": false,
+    "CFrame": [229.5885, -5.2043, -231.8286, 0.0174, -0.0018, -0.9998, -0.009, 1.0, -0.0019, 0.9998, 0.0091, 0.0174],
+    "Color": [17, 17, 17],
+    "FormFactor": "Plate",
+    "Size": [0.5278, 2.3778, 0.5889],
+    "TopSurface": "Smooth",
+    "Transparency": 1
+  }
+}

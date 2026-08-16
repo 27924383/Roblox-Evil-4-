@@ -1,0 +1,1257 @@
+{
+  "name": "Roblox-evil-4",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$path": "src/Shared"
+    },
+    "ServerScriptService": {
+      "$path": "src/Server"
+    },
+    "StarterGui": {
+      "$path": "src/StarterGui"
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMaxZoomDistance": 128,
+        "CharacterJumpPower": 50.145,
+        "CharacterUseJumpPower": false,
+        "DevComputerMovementMode": "Scriptable",
+        "DevTouchMovementMode": "Scriptable",
+        "EnableMouseLockOption": false,
+        "LoadCharacterAppearance": false
+      },
+      "StarterCharacter": {
+        "$className": "Model",
+        "Barrier": {
+          "$className": "Part",
+          "$properties": {
+            "CFrame": [-0.0901, 10.7304, 0.156, 0.0131, -0.4998, -0.866, -0.9997, -0.0262, 0, -0.0227, 0.8657, -0.5],
+            "CollisionGroup": "PlayerBarrier",
+            "CollisionGroupId": 1,
+            "CustomPhysicalProperties": {
+              "acousticAbsorption": 1.0,
+              "density": 0.0001,
+              "elasticity": 0.0,
+              "elasticityWeight": 0.0,
+              "friction": 0.0,
+              "frictionWeight": 0.0
+            },
+            "Massless": true,
+            "PivotOffset": [0, 0.2565, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+            "Shape": "Cylinder",
+            "Size": [3.09, 3.87, 4.68],
+            "Transparency": 1
+          },
+          "WeldConstraint": {
+            "$className": "WeldConstraint"
+          }
+        },
+        "Body Colors": {
+          "$className": "BodyColors",
+          "$properties": {
+            "HeadColor3": [0.9451, 0.749, 0.5098],
+            "LeftArmColor3": [0.9451, 0.749, 0.5098],
+            "LeftLegColor3": [0.9451, 0.749, 0.5098],
+            "RightArmColor3": [0.9451, 0.749, 0.5098],
+            "RightLegColor3": [0.9451, 0.749, 0.5098],
+            "TorsoColor3": [0.9451, 0.749, 0.5098]
+          }
+        },
+        "Clothing": {
+          "$className": "Shirt",
+          "$properties": {
+            "ShirtTemplate": "http://www.roblox.com/asset/?id=6046859413"
+          }
+        },
+        "Hair": {
+          "$className": "Part",
+          "$properties": {
+            "BottomSurface": "Smooth",
+            "CanCollide": false,
+            "CanQuery": false,
+            "CanTouch": false,
+            "CFrame": [-0.0636, 11.9147, 0.1489, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "EnableFluidForces": false,
+            "FormFactor": "Custom",
+            "Size": [1.8409, 1.3756, 1.5502],
+            "TopSurface": "Smooth"
+          },
+          "HairAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.0194, 0.3505, -0.0504, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "Kate's Hair Texture": {
+            "$className": "Decal",
+            "$properties": {
+              "Color3": [0.8353, 0.8353, 0.8353],
+              "TextureContent": "rbxassetid://2009538040"
+            }
+          },
+          "Mesh": {
+            "$className": "SpecialMesh",
+            "$properties": {
+              "MeshId": "rbxassetid://4864624574",
+              "MeshType": "FileMesh",
+              "Scale": [0.9689, 0.9826, 0.969],
+              "TextureId": "http://www.roblox.com/asset/?id=4863497341"
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1.9, 1.4, 1.6]
+            }
+          },
+          "WeldConstraint": {
+            "$className": "WeldConstraint"
+          }
+        },
+        "Head": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-0.1023, 11.6744, 0.1772, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1.1978, 1.2024, 1.1979],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430070993",
+            "RenderFidelity": "Precise",
+            "Size": [1.1606, 1.1815, 1.1606]
+          },
+          "FaceCenterAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0, -0.0003, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0, -0.0003]
+              }
+            }
+          },
+          "FaceFrontAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0, -0.5816, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0, -0.6003]
+              }
+            }
+          },
+          "HairAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.5896, -0.0003, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.6, -0.0003]
+              }
+            }
+          },
+          "HatAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.5896, -0.0003, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.6, -0.0003]
+              }
+            }
+          },
+          "Head": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071113",
+              "CageOrigin": [0, 0.0581, -0.0128, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [0, -2.5546, 0.0128, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "HeadRotationM6": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, 0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, -0.4913, -0.0003, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "Neck": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, 0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, -0.4913, -0.0003, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "NeckRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.4913, -0.0003, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.5, -0.0003]
+              }
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1.1978, 1.2024, 1.1979]
+            }
+          }
+        },
+        "Humanoid": {
+          "$className": "Humanoid",
+          "$properties": {
+            "AutoJumpEnabled": false,
+            "AutomaticScalingEnabled": false,
+            "AutoRotate": false,
+            "HipHeight": 2.1924,
+            "JumpPower": 0,
+            "MaxSlopeAngle": 89.9,
+            "RigType": "R15"
+          },
+          "Animator": {
+            "$className": "Animator",
+            "$properties": {
+              "PreferLodEnabled": false
+            }
+          }
+        },
+        "HumanoidRootPart": {
+          "$className": "Part",
+          "$properties": {
+            "CFrame": [-0.0817, 10.0856, 0.1414, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "PivotOffset": [0, 0.1326, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+            "Size": [2, 2, 1],
+            "Transparency": 1
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [2, 2, 1]
+            }
+          },
+          "RootAttachment": {
+            "$className": "Attachment"
+          },
+          "RootRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.35, 0]
+              }
+            }
+          }
+        },
+        "LeftFoot": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [0.3911, 7.0502, 0.3226, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 0.3, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071039",
+            "RenderFidelity": "Precise",
+            "Size": [1.0089, 0.312, 1.0011]
+          },
+          "LeftAnkle": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -0.5965, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.106, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftAnkleRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.106, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.1019, 0]
+              }
+            }
+          },
+          "LeftFoot": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071146",
+              "CageOrigin": [-0.0013, -0.0307, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [0.5013, 1.8842, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftFootAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.0184, -0.1596, -0.0503, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.0183, -0.1535, -0.0503]
+              }
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 0.3, 1]
+            }
+          }
+        },
+        "LeftHand": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [1.2046, 9.22, 0.8579, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 0.3001, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430070991",
+            "RenderFidelity": "Precise",
+            "Size": [0.9843, 0.3158, 1.0283]
+          },
+          "LeftGripAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.1578, 0, 1, 0, 0, 0, 0, 1, 0, -1, 0]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.15, 0]
+              }
+            }
+          },
+          "LeftHand": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071100",
+              "CageOrigin": [-0.0042, -0.0137, -0.006, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [1.5042, -0.1328, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftWrist": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0.0005, -0.5322, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0.0005, 0.1316, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftWristRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.0005, 0.1316, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.0005, 0.125, 0]
+              }
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 0.3001, 1]
+            }
+          }
+        },
+        "LeftLowerArm": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [1.1959, 9.8835, 0.8729, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.0519, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071005",
+            "RenderFidelity": "Precise",
+            "Size": [1.0011, 1.1175, 1.0019]
+          },
+          "LeftElbow": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0.0005, -0.3549, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0.0005, 0.2748, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftElbowRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.0005, 0.2748, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.0005, 0.2587, 0]
+              }
+            }
+          },
+          "LeftLowerArm": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071121",
+              "CageOrigin": [-0.0042, -0.2588, -0.006, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [1.5042, -0.5136, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftWristRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.0005, -0.5322, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.0005, -0.5009, 0]
+              }
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.0519, 1]
+            }
+          }
+        },
+        "LeftLowerLeg": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [0.3819, 7.7525, 0.3385, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.1931, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071049",
+            "RenderFidelity": "Precise",
+            "Size": [0.9928, 1.3007, 0.9728]
+          },
+          "LeftAnkleRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.5965, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.5472, 0]
+              }
+            }
+          },
+          "LeftKnee": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -0.4493, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.4132, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftKneeRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.4132, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.379, 0]
+              }
+            }
+          },
+          "LeftLowerLeg": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071153",
+              "CageOrigin": [-0.0013, -0.0856, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [0.5013, 1.29, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.1931, 1]
+            }
+          }
+        },
+        "LeftUpperArm": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [1.1877, 10.513, 0.8872, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.1687, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071044",
+            "RenderFidelity": "Precise",
+            "Size": [1.0011, 1.2416, 1.0019]
+          },
+          "LeftElbowRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.0005, -0.3549, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.0005, -0.3341, 0]
+              }
+            }
+          },
+          "LeftShoulder": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [-0.9716, 0.5975, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0.5005, 0.4189, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftShoulderAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.6208, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.5843, 0]
+              }
+            }
+          },
+          "LeftShoulderRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.5005, 0.4189, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.5, 0.3943, 0]
+              }
+            }
+          },
+          "LeftUpperArm": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071112",
+              "CageOrigin": [-0.0042, 0.1335, -0.006, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [1.5042, -1.4987, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.1687, 1]
+            }
+          }
+        },
+        "LeftUpperLeg": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [0.3706, 8.6147, 0.3581, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.2166, 0.9999],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071065",
+            "RenderFidelity": "Precise",
+            "Size": [0.9928, 1.3629, 0.9727]
+          },
+          "LeftHip": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [-0.5, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.4714, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "LeftHipRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.4714, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.4208, 0]
+              }
+            }
+          },
+          "LeftKneeRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.4493, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.4011, 0]
+              }
+            }
+          },
+          "LeftUpperLeg": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071131",
+              "CageOrigin": [-0.0006, 0.0473, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [0.5006, 0.377, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.2166, 0.9999]
+            }
+          }
+        },
+        "LowerTorso": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CFrame": [-0.0712, 9.2858, 0.1233, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [2, 0.4001, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071109",
+            "RenderFidelity": "Precise",
+            "Size": [1.9914, 0.4007, 1.004]
+          },
+          "LeftHipRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [-0.5, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [-0.5, -0.2, 0]
+              }
+            }
+          },
+          "LowerTorso": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071134",
+              "CageOrigin": [0, -0.0172, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [0, -0.1793, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [2, 0.4001, 1]
+            }
+          },
+          "RightHipRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.5, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0.5, -0.2, 0]
+              }
+            }
+          },
+          "Root": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RootRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.2, 0]
+              }
+            }
+          },
+          "WaistBackAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.2, 0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.2, 0.5]
+              }
+            }
+          },
+          "WaistCenterAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.2, 0]
+              }
+            }
+          },
+          "WaistFrontAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.2, -0.5, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.2, -0.5]
+              }
+            }
+          },
+          "WaistRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.2, 0]
+              }
+            }
+          }
+        },
+        "RightFoot": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-0.4749, 7.0502, -0.1774, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 0.3, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071082",
+            "RenderFidelity": "Precise",
+            "Size": [1.0089, 0.312, 1.0011]
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 0.3, 1]
+            }
+          },
+          "RightAnkle": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -0.5965, 0.0001, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.106, 0.0001, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightAnkleRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.106, 0.0001, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.1019, 0.0001]
+              }
+            }
+          },
+          "RightFoot": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071175",
+              "CageOrigin": [0.0013, -0.0307, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [-0.5013, 1.8842, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightFootAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [-0.0184, -0.1596, -0.0503, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [-0.0183, -0.1535, -0.0503]
+              }
+            }
+          }
+        },
+        "RightHand": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-1.3452, 9.22, -0.6143, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 0.3001, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430070997",
+            "RenderFidelity": "Precise",
+            "Size": [0.9843, 0.3158, 1.0283]
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 0.3001, 1]
+            }
+          },
+          "RightGripAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.1578, 0, 1, 0, 0, 0, 0, 1, 0, -1, 0]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.15, 0]
+              }
+            }
+          },
+          "RightWrist": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -0.5322, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.1316, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightWristRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.1316, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.125, 0]
+              }
+            }
+          }
+        },
+        "RightLowerArm": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-1.3539, 9.8835, -0.5992, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.0519, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071013",
+            "RenderFidelity": "Precise",
+            "Size": [1.0011, 1.1175, 1.0019]
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.0519, 1]
+            }
+          },
+          "RightElbow": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -0.355, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.2747, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightElbowRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.2747, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.2586, 0]
+              }
+            }
+          },
+          "RightLowerArm": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071157",
+              "CageOrigin": [0.0042, -0.2588, -0.006, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [-1.5042, -0.5136, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightWristRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.5322, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.5009, 0]
+              }
+            }
+          }
+        },
+        "RightLowerLeg": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-0.4841, 7.7525, -0.1615, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.1931, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071105",
+            "RenderFidelity": "Precise",
+            "Size": [0.9928, 1.3007, 0.9728]
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.1931, 1]
+            }
+          },
+          "RightAnkleRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.5965, 0.0001, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.5472, 0.0001]
+              }
+            }
+          },
+          "RightKnee": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, -0.4492, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.4134, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightKneeRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.4134, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.3792, 0]
+              }
+            }
+          },
+          "RightLowerLeg": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071172",
+              "CageOrigin": [0.0013, -0.0856, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [-0.5013, 1.29, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          }
+        },
+        "RightUpperArm": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-1.3622, 10.513, -0.5849, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.1687, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071041",
+            "RenderFidelity": "Precise",
+            "Size": [1.0011, 1.2416, 1.0019]
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.1687, 1]
+            }
+          },
+          "RightElbowRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.355, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.3342, 0]
+              }
+            }
+          },
+          "RightShoulder": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0.9716, 0.5975, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [-0.5005, 0.4189, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightShoulderAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.6208, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.5843, 0]
+              }
+            }
+          },
+          "RightShoulderRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [-0.5005, 0.4189, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [-0.5, 0.3943, 0]
+              }
+            }
+          },
+          "RightUpperArm": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071148",
+              "CageOrigin": [0.0042, 0.1335, -0.006, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [-1.5042, -1.4987, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          }
+        },
+        "RightUpperLeg": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CanCollide": false,
+            "CFrame": [-0.4954, 8.6147, -0.142, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [1, 1.2166, 0.9999],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071119",
+            "RenderFidelity": "Precise",
+            "Size": [0.9928, 1.3629, 0.9727]
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [1, 1.2166, 0.9999]
+            }
+          },
+          "RightHip": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0.5, -0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, 0.4714, -0.0001, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "RightHipRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.4714, -0.0001, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.4208, -0.0001]
+              }
+            }
+          },
+          "RightKneeRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.4492, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.4009, 0]
+              }
+            }
+          },
+          "RightUpperLeg": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071161",
+              "CageOrigin": [0.0006, 0.0473, -0.0065, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [-0.5006, 0.377, 0.0063, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          }
+        },
+        "UpperTorso": {
+          "$className": "MeshPart",
+          "$properties": {
+            "CFrame": [-0.0849, 10.3345, 0.1471, -0.866, -0.0131, 0.4998, 0, 0.9997, 0.0262, -0.5, 0.0227, -0.8657],
+            "CollisionGroup": "Player",
+            "CollisionGroupId": 2,
+            "Color": [241, 191, 130],
+            "InitialSize": [2, 1.6, 1],
+            "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071038",
+            "RenderFidelity": "Precise",
+            "Size": [1.9432, 1.698, 1.004]
+          },
+          "BodyBackAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.2122, 0.502, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.2, 0.5]
+              }
+            }
+          },
+          "BodyFrontAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.2122, -0.502, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.2, -0.5]
+              }
+            }
+          },
+          "LeftCollarAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [-0.9716, 0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [-1, 0.8, 0]
+              }
+            }
+          },
+          "LeftShoulderRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [-0.9716, 0.5975, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [-1, 0.563, 0]
+              }
+            }
+          },
+          "NeckAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.8, 0]
+              }
+            }
+          },
+          "NeckRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, 0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, 0.8, 0]
+              }
+            }
+          },
+          "OriginalSize": {
+            "$className": "Vector3Value",
+            "$properties": {
+              "Value": [2, 1.6, 1]
+            }
+          },
+          "RightCollarAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.9716, 0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [1, 0.8, 0]
+              }
+            }
+          },
+          "RightShoulderRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0.9716, 0.5975, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [1, 0.563, 0]
+              }
+            }
+          },
+          "UpperTorso": {
+            "$className": "WrapTarget",
+            "$properties": {
+              "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071117",
+              "CageOrigin": [0, -0.0229, -0.0082, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "ImportOrigin": [0, -1.1736, 0.008, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "Waist": {
+            "$className": "Motor6D",
+            "$properties": {
+              "C0": [0, 0.2, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+              "C1": [0, -0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            }
+          },
+          "WaistRigAttachment": {
+            "$className": "Attachment",
+            "$properties": {
+              "CFrame": [0, -0.849, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+            },
+            "OriginalPosition": {
+              "$className": "Vector3Value",
+              "$properties": {
+                "Value": [0, -0.8, 0]
+              }
+            }
+          }
+        }
+      },
+      "StarterCharacterScripts": {
+        "$path": "src/StarterCharacter"
+      },
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayer"
+      }
+    }
+  }
+}

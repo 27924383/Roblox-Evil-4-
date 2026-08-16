@@ -1,0 +1,13 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CFrame": [4.469, 7.7607, -97.2309, 0, 0, 1, -0.041, 0.9992, 0, -0.9992, -0.041, 0],
+    "CollisionGroup": "Ganado",
+    "CollisionGroupId": 5,
+    "Color": [34, 24, 17],
+    "InitialSize": [2, 1.6, 1],
+    "MeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=7430071038",
+    "RenderFidelity": "Precise",
+    "Size": [1.9432, 1.698, 1.004]
+  }
+}

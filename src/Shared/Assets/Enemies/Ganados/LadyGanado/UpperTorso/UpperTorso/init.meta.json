@@ -1,0 +1,9 @@
+{
+  "className": "WrapTarget",
+  "properties": {
+    "CageMeshContent": "https://assetdelivery.roblox.com/v1/asset/?id=6962736232",
+    "CageOrigin": [0.003, 0.0906, 0.0, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "ImportOrigin": [0, -2.7185, 0.0017, 1, 0, 0, 0, 1, 0, 0, 0, 1],
+    "Stiffness": 1
+  }
+}

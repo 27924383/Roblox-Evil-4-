@@ -1,0 +1,9 @@
+{
+  "className": "ProximityPrompt",
+  "properties": {
+    "ClickablePrompt": false,
+    "MaxActivationDistance": 4,
+    "RequiresLineOfSight": false,
+    "Style": "Custom"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "className": "TextLabel",
+  "properties": {
+    "BackgroundColor3": [1, 1, 1],
+    "BackgroundTransparency": 1,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/SourceSansPro.json",
+      "style": "Normal",
+      "weight": "Regular"
+    },
+    "Position": [[0.0, 0.0], [0.563, 0.0]],
+    "RichText": true,
+    "Size": [[0.9989, 0.0], [0.0861, 0.0]],
+    "Text": "Take idk what test this ui idk stuff test 123 lorem impsu?",
+    "TextColor3": [0.7961, 0.7961, 0.7961],
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextTransparency": 0.08,
+    "TextWrapped": true,
+    "TextYAlignment": "Top",
+    "ZIndex": 108
+  }
+}

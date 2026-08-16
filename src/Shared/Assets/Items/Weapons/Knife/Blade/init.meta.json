@@ -1,0 +1,16 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [22.8389, 10.9559, -139.8372, -1, 0, 0, 0, 1, 0, 0, 0, -1],
+    "Color": [231, 231, 236],
+    "DoubleSided": true,
+    "EnableFluidForces": false,
+    "InitialSize": [13.0707, 50.0, 6.0694],
+    "Material": "Metal",
+    "MaterialVariant": "Metal",
+    "MeshContent": "rbxassetid://13712333522",
+    "RenderFidelity": "Precise",
+    "Size": [0.4314, 1.8519, 0.1082]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "className": "BodyColors",
+  "properties": {
+    "HeadColor3": [0.8, 0.5569, 0.4118],
+    "LeftArmColor3": [0.8, 0.5569, 0.4118],
+    "LeftLegColor3": [0.8, 0.5569, 0.4118],
+    "RightArmColor3": [0.8, 0.5569, 0.4118],
+    "RightLegColor3": [0.8, 0.5569, 0.4118],
+    "TorsoColor3": [0.8, 0.5569, 0.4118]
+  }
+}

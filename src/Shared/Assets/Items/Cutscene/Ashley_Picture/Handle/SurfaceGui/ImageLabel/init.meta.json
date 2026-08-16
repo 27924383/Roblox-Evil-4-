@@ -1,0 +1,12 @@
+{
+  "className": "ImageLabel",
+  "properties": {
+    "BackgroundColor3": [1, 1, 1],
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "ClipsDescendants": true,
+    "ImageContent": "rbxassetid://16793289306",
+    "Size": [[1.0, 0.0], [1.0, 0.0]],
+    "TileSize": [[1.2, 0.0], [1.0, 0.0]]
+  }
+}

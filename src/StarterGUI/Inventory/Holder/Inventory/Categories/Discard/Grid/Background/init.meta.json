@@ -1,0 +1,13 @@
+{
+  "className": "ImageLabel",
+  "properties": {
+    "BackgroundColor3": [0.0314, 0.0314, 0.0314],
+    "BackgroundTransparency": 0.2,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "ImageContent": "rbxassetid://18338868913",
+    "Position": [[-0.0635, 0.0], [-0.0308, 0.0]],
+    "Size": [[1.1024, 0.0], [1.0577, 0.0]],
+    "ZIndex": 2
+  }
+}

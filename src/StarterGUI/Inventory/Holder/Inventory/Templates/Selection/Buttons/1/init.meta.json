@@ -1,0 +1,27 @@
+{
+  "className": "TextButton",
+  "properties": {
+    "Attributes": {
+      "PositionInList": 1
+    },
+    "AutoButtonColor": false,
+    "BackgroundColor3": [1, 1, 1],
+    "BackgroundTransparency": 1,
+    "BorderColor3": [0, 0, 0],
+    "BorderSizePixel": 0,
+    "FontFace": {
+      "cachedFaceId": null,
+      "family": "rbxasset://fonts/families/SourceSansPro.json",
+      "style": "Normal",
+      "weight": "Regular"
+    },
+    "Size": [[1.0, 0.0], [0.333, 0.0]],
+    "Text": "Equip",
+    "TextColor3": [0.7059, 0.7059, 0],
+    "TextScaled": true,
+    "TextSize": 14,
+    "TextWrapped": true,
+    "TextXAlignment": "Left",
+    "ZIndex": 14
+  }
+}

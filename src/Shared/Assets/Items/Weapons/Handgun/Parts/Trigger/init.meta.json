@@ -1,0 +1,25 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false,
+    "CFrame": [0.0357, 2.7385, 0.0027, 0, 0, -1, -0.9997, -0.0262, 0, -0.0262, 0.9997, 0],
+    "Color": [124, 92, 70],
+    "CustomPhysicalProperties": {
+      "acousticAbsorption": 1.0,
+      "density": 0.0001,
+      "elasticity": 0.0,
+      "elasticityWeight": 0.0,
+      "friction": 0.0,
+      "frictionWeight": 0.0
+    },
+    "DoubleSided": true,
+    "InitialSize": [19.0379, 37.2699, 18.0522],
+    "Massless": true,
+    "Material": "Rock",
+    "MeshContent": "rbxassetid://14251028497",
+    "Reflectance": 1,
+    "Size": [0.0607, 0.1189, 0.0576]
+  }
+}

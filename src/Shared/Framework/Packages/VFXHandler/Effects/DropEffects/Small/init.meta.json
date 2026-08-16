@@ -1,0 +1,37 @@
+{
+  "className": "ParticleEmitter",
+  "properties": {
+    "Lifetime": [4, 4],
+    "LightEmission": 1,
+    "LightInfluence": 1,
+    "Rate": 2,
+    "Size": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 2.0
+      }, {
+        "envelope": 0.0,
+        "time": 0.0886,
+        "value": 0.0
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 0.0
+      }],
+    "Speed": [0, 0],
+    "TimeScale": 0.5,
+    "Transparency": [{
+        "envelope": 0.0,
+        "time": 0.0,
+        "value": 0.0
+      }, {
+        "envelope": 0.0,
+        "time": 0.0045,
+        "value": 0.8125
+      }, {
+        "envelope": 0.0,
+        "time": 1.0,
+        "value": 0.0
+      }]
+  }
+}

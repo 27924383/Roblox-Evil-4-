@@ -1,0 +1,8 @@
+{
+  "className": "VectorForce",
+  "properties": {
+    "ApplyAtCenterOfMass": true,
+    "Enabled": false,
+    "Force": [1, 0, 0]
+  }
+}

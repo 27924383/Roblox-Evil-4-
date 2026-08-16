@@ -1,0 +1,14 @@
+{
+  "className": "MeshPart",
+  "properties": {
+    "CanCollide": false,
+    "CFrame": [254.7112, 0.2859, -241.3106, -0.9998, -0.0176, 0.0003, -0.0176, 0.9998, -0.0029, -0.0003, -0.0029, -1.0],
+    "Color": [159, 161, 172],
+    "InitialSize": [47.1921, 23.4606, 176.5689],
+    "Material": "Metal",
+    "MaterialVariant": "Metal",
+    "MeshContent": "rbxassetid://18936657258",
+    "PivotOffset": [-1.1012, 0.0001, 0, 0, 0, -1, -1, 0, 0, 0, 1, 0],
+    "Size": [0.3791, 0.1884, 1.4183]
+  }
+}
